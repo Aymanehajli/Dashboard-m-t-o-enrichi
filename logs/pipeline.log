@@ -1,0 +1,59 @@
+[2025-12-16 16:40:07] INFO - __main__: ============================================================
+[2025-12-16 16:40:07] INFO - __main__: 🚀 PIPELINE OPEN DATA - MÉTÉO & GÉO
+[2025-12-16 16:40:07] INFO - __main__: ============================================================
+[2025-12-16 16:40:07] WARNING - __main__: Pipeline sauté : Rapport de qualité déjà existant pour aujourd'hui dans C:\Users\mathi\Documents\Master\Open-Data\tp2-pipeline\data\reports. Exécution incrémentale.[2025-12-16 20:24:58] INFO - __main__: ============================================================
+[2025-12-16 20:24:58] INFO - __main__: 🚀 PIPELINE OPEN DATA - MÉTÉO & GÉO
+[2025-12-16 20:24:58] INFO - __main__: ============================================================
+[2025-12-16 20:24:58] INFO - __main__: 
+📥 ÉTAPE 1 : Acquisition des données
+[2025-12-16 20:25:34] INFO - __main__: 
+🌍 ÉTAPE 2 : Enrichissement (géocodage)
+[2025-12-16 20:25:49] INFO - __main__: 
+🔧 ÉTAPE 3 : Transformation et nettoyage
+[2025-12-16 20:25:49] INFO - __main__:    Résumé des transformations:
+• Doublons supprimés: 7
+• quality_score: 343 nulls → 'unknown'
+• Normalisation texte: ['validated_city']
+• Ajout: temperature_amplitude
+• Ajout: precipitation_category
+• Ajout: is_geocoded
+[2025-12-16 20:25:49] INFO - __main__: 
+📊 ÉTAPE 4 : Analyse de qualité
+[2025-12-16 20:25:49] INFO - __main__:    Note: C
+[2025-12-16 20:25:49] INFO - __main__:    Complétude: 100.0%
+[2025-12-16 20:25:49] INFO - __main__:    Doublons: 98.0%
+[2025-12-16 20:25:49] INFO - LiteLLM: 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+[2025-12-16 20:35:15] INFO - __main__: ============================================================
+[2025-12-16 20:35:15] INFO - __main__: 🚀 PIPELINE OPEN DATA - MÉTÉO & GÉO
+[2025-12-16 20:35:15] INFO - __main__: ============================================================
+[2025-12-16 20:35:15] INFO - __main__: 
+📥 ÉTAPE 1 : Acquisition des données
+[2025-12-16 20:35:52] INFO - __main__: 
+🌍 ÉTAPE 2 : Enrichissement (géocodage)
+[2025-12-16 20:36:08] INFO - __main__: 
+🔧 ÉTAPE 3 : Transformation et nettoyage
+[2025-12-16 20:36:08] INFO - __main__:    Résumé des transformations:
+• Doublons supprimés: 7
+• quality_score: 343 nulls → 'unknown'
+• Normalisation texte: ['validated_city']
+• Ajout: temperature_amplitude
+• Ajout: precipitation_category
+• Ajout: is_geocoded
+[2025-12-16 20:36:08] INFO - __main__: 
+📊 ÉTAPE 4 : Analyse de qualité
+[2025-12-16 20:36:08] INFO - __main__:    Note: C
+[2025-12-16 20:36:08] INFO - __main__:    Complétude: 100.0%
+[2025-12-16 20:36:08] INFO - __main__:    Doublons: 98.0%
+[2025-12-16 20:36:08] INFO - LiteLLM: 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+[2025-12-16 20:36:09] INFO - __main__: 
+💾 ÉTAPE 5 : Stockage final
+[2025-12-16 20:36:11] INFO - __main__: 
+============================================================
+[2025-12-16 20:36:11] INFO - __main__: ✅ PIPELINE TERMINÉ
+[2025-12-16 20:36:11] INFO - __main__: ============================================================
+[2025-12-16 20:36:11] INFO - __main__:    Durée: 55s
+[2025-12-16 20:36:11] INFO - __main__:    Enregistrements: 343
+[2025-12-16 20:36:11] INFO - __main__:    Qualité: C
+[2025-12-16 20:36:11] INFO - __main__:    Fichier: /Users/aymanehajli/Desktop/IPSSI/OpenData/TP2_AymaneHajli/tp2-pipeline/data/processed/meteo_enriched_20251216_203609.parquet
